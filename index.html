@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tonekit</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>tone<i>kit</i></h1><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><section class="panel ctl"><label>Root<select id="root"></select></label><label>Scale<select id="scale"></select></label><label>Chord<select id="chord"></select></label><button id="playscale">Play scale</button><button id="playchord">Play chord</button></section>
+<div id="piano" class="piano"></div>
+<section class="panel info"><div><h2>Notes</h2><div id="notes" class="big"></div></div><div><h2>Detected</h2><div id="det" class="big"></div></div><div><h2>Frequency</h2><div id="hz" class="big"></div></div></section>
+<p class="note">Click keys or use A W S E D F T G Y H U J. Notes in the selected scale are highlighted.</p></main>
+<script type="module" src="app.js"></script></body></html>

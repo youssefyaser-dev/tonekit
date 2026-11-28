@@ -1,0 +1,1 @@
+{ "name": "tonekit", "version": "1.0.0", "description": "Music theory helpers with an on-screen piano: scales, chords, intervals, chord detection and frequencies.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8815" }, "license": "MIT" }
